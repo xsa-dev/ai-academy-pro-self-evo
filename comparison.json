@@ -1,0 +1,12 @@
+{
+  "full": {
+    "error": "OPENAI_API_KEY не задан; реального вызова нет",
+    "usage": null,
+    "seconds": null
+  },
+  "short": {
+    "error": "OPENAI_API_KEY не задан; реального вызова нет",
+    "usage": null,
+    "seconds": null
+  }
+}
